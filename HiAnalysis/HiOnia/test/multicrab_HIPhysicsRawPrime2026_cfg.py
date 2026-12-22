@@ -35,8 +35,8 @@ config.Data.unitsPerJob = 5000000
 
 config.Data.allowNonValidInputDataset = True
 config.Data.publication = False
-config.Data.runRange = '404469-404764'
-config.Data.lumiMask = 'https://cms-service-dqmdc.web.cern.ch/CAF/certification/Collisions26HI/DCSOnly_JSONS/dailyDCSOnlyJSON/Collisions26HI_5p36TeV_Latest.json'
+config.Data.runRange = '404469-404926'
+config.Data.lumiMask = 'https://cms-service-dqmdc.web.cern.ch/CAF/certification/Collisions26HI/Collisions26HI_5p36TeV_404337_404926_muon.json'
 
 config.Data.outLFNDirBase = '/store/group/phys_heavyions/dileptons/Data2026/Oniatrees/'
 
